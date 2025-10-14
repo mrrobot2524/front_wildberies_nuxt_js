@@ -90,11 +90,11 @@ button {
 }
 
 .slide-1 {
-    background: #b4d1e0 url("../images/slide-image-1.png") no-repeat top right 30%;
+    background: #b4d1e0 url("/images/slide-image-1.png") no-repeat top right 30%;
 }
 
 .slide-2 {
-    background: #b9e0b4 url("../images/slide-image-1.png") no-repeat top right 30%;
+    background: #b9e0b4 url("/images/slide-image-1.png") no-repeat top right 30%;
 }
 
 .label {
@@ -151,18 +151,18 @@ button {
 }
 
 .card-1 {
-    background: #e3e2e3 url("../images/card-image-1.jpg") no-repeat top right;
+    background: #e3e2e3 url("/images/card-image-1.jpg") no-repeat top right;
     background-size: cover;
 }
 
 .card-2 {
-    background: #000 url("../images/card-image-2.jpg") no-repeat top right;
+    background: #000 url("/images/card-image-2.jpg") no-repeat top right;
     background-size: cover;
 }
 
 .card-3 {
     padding-top: 35px;
-    background: #ccd5e6 url("../images/card-image-3.png") no-repeat top right 10%;
+    background: #ccd5e6 url("/images/card-image-3.png") no-repeat top right 10%;
     background-size: contain;
 }
 
@@ -172,7 +172,7 @@ button {
     align-items: flex-start;
     padding-top: 35px;
     padding-left: 25px;
-    background: #ff4f52 url("../images/card-image-4.png") no-repeat top right;
+    background: #ff4f52 url("/images/card-image-4.png") no-repeat top right;
     background-size: contain;
 }
 
