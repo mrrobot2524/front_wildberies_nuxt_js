@@ -6,7 +6,7 @@ export interface Query {
 
 const getFilteredProducts = (products: Product[], query: Query) => {
     if(query.field && query.name){
-        return products.filter(c => c[query.field] === query.name).reverse();
+        return products.filter(c => c[query.field] === query.name).reverse() ;
     }else{
         return products.reverse();
     }
